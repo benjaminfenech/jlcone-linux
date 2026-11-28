@@ -1,6 +1,6 @@
 # Repackages JLCPCB's official .deb (Electron 35 app, bundled runtime) for RHEL/Fedora.
 # sha512 from the publisher's update feed (latest-linux.yml); update.sh rewrites it
-%global deb_sha512 2e0d09899970f2f580f39bf28fc23217622ec190818cfc9373c8cd97d9d42b396d1f7c8bdc2750ddeeb027352b6faca57f4bf8a5171f0aa3c1bc51ffb642b03d
+%global deb_sha512 631f71dc573d440c685647660f9937902c5e392e46609914f8831956a3718b1308903e371638378b6dc75f8819e45408090d9d6be0094c38630d2cd3a2c81ffa
 
 # Prebuilt binaries: no debuginfo, stripping or build-id links
 %global debug_package %{nil}
@@ -11,7 +11,7 @@
 %global __requires_exclude ^(libffmpeg|libEGL|libGLESv2|libvk_swiftshader|libvulkan)\\.so.*$
 
 Name:           jlcone-bin
-Version:        1.0.73
+Version:        1.0.74
 Release:        1%{?dist}
 Summary:        JLCONE - JLCPCB Desktop Client
 License:        Proprietary
