@@ -1,6 +1,6 @@
 # Repackages the upstream .deb (Electron 35 app, bundled runtime) for Arch.
 pkgname=jlcone-bin
-pkgver=1.0.74
+pkgver=1.0.75
 pkgrel=1
 pkgdesc="JLCONE - JLCPCB Desktop Client"
 arch=('x86_64')
@@ -17,7 +17,7 @@ source=("https://rs.jlcpcb.com/static/APP/app_version/jlcone-${pkgver}.deb"
         "jlcone.sh")
 noextract=("jlcone-${pkgver}.deb")
 # sha512 from the publisher's update feed (latest-linux.yml); update.sh rewrites it
-sha512sums=('631f71dc573d440c685647660f9937902c5e392e46609914f8831956a3718b1308903e371638378b6dc75f8819e45408090d9d6be0094c38630d2cd3a2c81ffa'
+sha512sums=('120325c9af6a9251eb45bf6a29bd04f579d3ae0a83cd2a48b33089243c06d394cfcb7ca428f539ae7e220d467eebe5c498963addad9f17f7099d5978c0ad6865'
             'SKIP')
 
 package() {
